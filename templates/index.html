@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>AI 코디 추천</title>
+</head>
+<body>
+  <h1>AI 코디 추천</h1>
+  <form method="POST">
+    스타일(persona): <input name="persona"><br>
+    성별: <input name="gender"><br>
+    연령대: <input name="age_label"><br>
+    지역: <input name="city"><br>
+    피부톤: <input name="skin_tone"><br>
+    체형: <input name="body_shape"><br>
+    <button type="submit">추천받기</button>
+  </form>
+
+  {% if result %}
+    <h2>추천 결과 (날씨: {{ weather }})</h2>
+    <ul>
+      <li>상의: {{ result["상의"] }}</li>
+      <li>하의: {{ result["하의"] }}</li>
+      <li>신발: {{ result["신발"] }}</li>
+      <li>액세서리: {{ result["액세서리"] }}</li>
+    </ul>
+  {% endif %}
+</body>
+</html>
